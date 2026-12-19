@@ -6,17 +6,18 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **1** | 0 | 1 | 0 | `2026-12-16` |
+| **2** | 0 | 2 | 0 | `2026-12-19` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (1)
+### DSA (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [702. Largest Element](./DSA/General/largest-element) | [CPP](./DSA/General/largest-element/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-16` |
+| 0002 | [255. Search insert position](./DSA/Binary-Search/search-insert-position) | [CPP](./DSA/Binary-Search/search-insert-position/solution.cpp) | ⚪ Unspecified | `Binary-Search` | `2026-12-19` |
 
 ---
 
